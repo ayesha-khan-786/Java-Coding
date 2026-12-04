@@ -12,15 +12,21 @@
 
 
 ## 🎯 Goal
-Revise Java Core concepts and solve DSA problems 
-every single day.
+Understand Java and DSA concepts properly, one topic at a time,
+and practice problems regularly.
 
 ## 👤 About Me
 - 🎓 BBA (CA) 3rd Year Student
 - 💡 Learning: Java + DSA
 - 🔍 Looking for: Internship 2026
 
-## 📅 Progress Tracker
+## 📈 My Journey
+- **Phase 1 (28 June - Sept 2026)**
+- **Break:** Oct - Nov 2026 (college work).
+- **Phase 2 (restarted Dec 2026) : ** learning concept by concept,
+  solving LeetCode problems
+
+## 📅 Phase 1 Tracker
 
 | Que | Topic | Problem Solved | Status |
 |-----|-------|---------------|--------|
@@ -60,6 +66,8 @@ every single day.
 | 34  | LeetCode | String Compression (#443) | ⏳ Done |
 | 35  | LeetCode | Longest Common Prefix (#14) | ⏳ Done |
 
+## 📅 Phase 2 Tracker
+| Date |     Concept      |     What I understood     |     Problems     |    Status    | 
 
 ## 🗓️ Start Date: June 28, 2026
 
