@@ -1,4 +1,4 @@
-# ☕ 100 Days Of Java
+# ☕  Java Coding
 
 
 
@@ -7,22 +7,28 @@
 
 
 
-![Days](https://img.shields.io/badge/Day-035-blue)
+![Questions](https://img.shields.io/badge/Que-035-blue)
 
 
 
 ## 🎯 Goal
-Revise Java Core concepts and solve DSA problems 
-every single day for 100 days.
+Understand Java and DSA concepts properly, one topic at a time,
+and practice problems regularly.
 
 ## 👤 About Me
 - 🎓 BBA (CA) 3rd Year Student
 - 💡 Learning: Java + DSA
 - 🔍 Looking for: Internship 2026
 
-## 📅 Progress Tracker
+## 📈 My Journey
+- **Phase 1 (28 June - Sept 2026)**
+- **Break:** Oct - Nov 2026 (college work).
+- **Phase 2 (restarted Dec 2026) : ** learning concept by concept,
+  solving LeetCode problems
 
-| Day | Topic | Problem Solved | Status |
+## 📅 Phase 1 Tracker
+
+| Que | Topic | Problem Solved | Status |
 |-----|-------|---------------|--------|
 | 01  |  Flowcharts, Operators, Patterns     |           Pattern Que    | ⏳ Done    |
 | 02  |  Arrays | Linear Search, Largest in Array | ⏳ Done    |
@@ -60,6 +66,8 @@ every single day for 100 days.
 | 34  | LeetCode | String Compression (#443) | ⏳ Done |
 | 35  | LeetCode | Longest Common Prefix (#14) | ⏳ Done |
 
+## 📅 Phase 2 Tracker
+| Date |     Concept      |     What I understood     |     Problems     |    Status    | 
 
 ## 🗓️ Start Date: June 28, 2026
 
