@@ -68,6 +68,7 @@ and practice problems regularly.
 
 ## 📅 Phase 2 Tracker
 | Date |     Concept      |     What I understood     |     Problems     |    Status    | 
+|-----|-------|---------------|--------|-----------|
 | 6 Dec | HashMap  | key-value pairs | Two Sum (#1)  | ✅ |
 | 8 Dec | HashMap  | key-value pairs | Contains Duplicate (#217) | ✅ |
 
